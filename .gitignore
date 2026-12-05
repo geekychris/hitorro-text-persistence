@@ -35,3 +35,6 @@ Thumbs.db
 # Indexes
 index/
 *.idx
+
+# Repo-local Maven repository (see settings.xml)
+.mvn-repo/
